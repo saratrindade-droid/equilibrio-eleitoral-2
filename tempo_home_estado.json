@@ -1,22 +1,28 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/mercado/2026/11/trabuco-no-lula-4-deve-distensionar-relacao-de-conflito-com-bc-dizem-aliados.shtml": {
+    "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/11/por-que-lula-escolheu-trabuco.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/celso-rocha-de-barros",
+      "entrada": "2026-11-28T18:18:34",
+      "local": 1
+    },
+    "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/11/lula-nao-sinalizara-tao-cedo-a-quem-deixara-seu-lugar.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/dora-kramer",
+      "entrada": "2026-11-28T18:18:34",
+      "local": 2
+    },
+    "https://www1.folha.uol.com.br/poder/2026/11/lula-contem-turbulencia-do-mercado-com-indicacao-de-trabuco-e-reduz-pressao-sobre-formacao-de-governo.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-11-28T18:18:34",
+      "local": 6
+    },
+    "https://www1.folha.uol.com.br/mercado/2026/11/lula-indicou-trabuco-a-dilma-que-rejeitou-e-escolheu-levy-historia-e-contada-em-livro.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "mercado/2026",
-      "entrada": "2026-11-28T10:20:19",
-      "local": 8
-    },
-    "https://www1.folha.uol.com.br/colunas/painel/2026/11/elogio-de-haddad-a-trabuco-ecoa-mensagem-de-banqueiro-para-petista-em-2022.shtml": {
-      "categoria_texto": "Haddad",
-      "editoria_texto": "colunas/painel",
-      "entrada": "2026-11-28T10:20:19",
+      "entrada": "2026-11-28T18:18:34",
       "local": 9
-    },
-    "https://www1.folha.uol.com.br/mercado/2026/11/veja-dez-desafios-para-luiz-carlos-trabuco-na-fazenda-do-governo-lula-4.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2026",
-      "entrada": "2026-11-28T10:20:19",
-      "local": 10
     }
   },
   "totais": {
@@ -482,6 +488,9 @@
     "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/11/lula-capitulou.shtml": 396.2,
     "https://www1.folha.uol.com.br/mercado/2026/11/lula-fala-em-ajustes-diz-que-nao-pode-gastar-dinheiro-a-toa-mas-nega-corte-de-beneficios.shtml": 396.2,
     "https://www1.folha.uol.com.br/mercado/2026/11/haddad-deseja-sorte-e-serenidade-a-trabuco-e-diz-que-fazenda-deve-mirar-programa-eleito-nas-ruas.shtml": 396.2,
-    "https://c-level.folha.uol.com.br/financas/2026/11/pgr-opina-contra-obrigar-governo-lula-a-avalizar-emprestimo-para-salvar-brb.shtml": 492.9
+    "https://c-level.folha.uol.com.br/financas/2026/11/pgr-opina-contra-obrigar-governo-lula-a-avalizar-emprestimo-para-salvar-brb.shtml": 492.9,
+    "https://www1.folha.uol.com.br/mercado/2026/11/trabuco-no-lula-4-deve-distensionar-relacao-de-conflito-com-bc-dizem-aliados.shtml": 478.3,
+    "https://www1.folha.uol.com.br/colunas/painel/2026/11/elogio-de-haddad-a-trabuco-ecoa-mensagem-de-banqueiro-para-petista-em-2022.shtml": 478.3,
+    "https://www1.folha.uol.com.br/mercado/2026/11/veja-dez-desafios-para-luiz-carlos-trabuco-na-fazenda-do-governo-lula-4.shtml": 478.3
   }
 }
