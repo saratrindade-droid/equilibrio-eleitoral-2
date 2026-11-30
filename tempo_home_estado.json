@@ -1,10 +1,10 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/11/pl-empurra-o-centrao-para-lula.shtml": {
+    "https://www1.folha.uol.com.br/mercado/2026/11/lula-despeja-r-240-bi-em-creditos-por-reeleicao-limita-bc-contra-inflacao-e-dificulta-queda-de-juros.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "colunas/lara-mesquita",
-      "entrada": "2026-11-29T21:19:31",
-      "local": 1
+      "editoria_texto": "mercado/2026",
+      "entrada": "2026-11-30T12:25:14",
+      "local": 6
     }
   },
   "totais": {
@@ -479,6 +479,7 @@
     "https://www1.folha.uol.com.br/mercado/2026/11/lula-indicou-trabuco-a-dilma-que-rejeitou-e-escolheu-levy-historia-e-contada-em-livro.shtml": 328.8,
     "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/11/lula-nao-sinalizara-tao-cedo-a-quem-deixara-seu-lugar.shtml": 1133.7,
     "https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/11/fundamentos-ou-expectativas.shtml": 487.3,
-    "https://www1.folha.uol.com.br/colunas/becky-korich/2026/11/o-roger-waters-nao-janja.shtml": 487.3
+    "https://www1.folha.uol.com.br/colunas/becky-korich/2026/11/o-roger-waters-nao-janja.shtml": 487.3,
+    "https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/11/pl-empurra-o-centrao-para-lula.shtml": 905.7
   }
 }
