@@ -1,10 +1,10 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-avisa-aliados-que-deixara-indicacao-do-stf-para-2027.shtml": {
+    "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/omissao-estrategica.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-02T16:23:42",
-      "local": 6
+      "editoria_texto": "colunas/helioschwartsman",
+      "entrada": "2026-12-03T18:21:22",
+      "local": 1
     }
   },
   "totais": {
@@ -483,6 +483,7 @@
     "https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/11/pl-empurra-o-centrao-para-lula.shtml": 905.7,
     "https://www1.folha.uol.com.br/mercado/2026/11/lula-despeja-r-240-bi-em-creditos-por-reeleicao-limita-bc-contra-inflacao-e-dificulta-queda-de-juros.shtml": 869.8,
     "https://www1.folha.uol.com.br/cotidiano/2026/11/lula-anuncia-alckmin-como-ministro-da-seguranca-publica.shtml": 1056.9,
-    "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-formacao-de-novo-governo-lula-e-dados-dos-eua-no-radar.shtml": 1191.8
+    "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-formacao-de-novo-governo-lula-e-dados-dos-eua-no-radar.shtml": 1191.8,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-avisa-aliados-que-deixara-indicacao-do-stf-para-2027.shtml": 1557.7
   }
 }
