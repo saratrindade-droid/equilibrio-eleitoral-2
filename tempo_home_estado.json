@@ -5,6 +5,18 @@
       "editoria_texto": "mercado/2026",
       "entrada": "2026-12-04T18:27:00",
       "local": 6
+    },
+    "https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-diz-lula-em-discurso-lido-por-mauro-vieira.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "mercado/2026",
+      "entrada": "2026-12-05T01:15:01",
+      "local": 7
+    },
+    "https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "mundo/2026",
+      "entrada": "2026-12-05T01:15:01",
+      "local": 9
     }
   },
   "totais": {
