@@ -1,22 +1,10 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/mercado/2026/12/lula-da-ultimato-ao-mercosul-e-diz-que-brasil-tambem-vai-negociar-por-fora-do-bloco.shtml": {
+    "https://www1.folha.uol.com.br/colunas/josesimao/2026/12/adorei-o-nome-do-novo-ministro-da-fazenda-indicado-por-lula.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-04T18:27:00",
-      "local": 6
-    },
-    "https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-diz-lula-em-discurso-lido-por-mauro-vieira.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-05T01:15:01",
-      "local": 7
-    },
-    "https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "mundo/2026",
-      "entrada": "2026-12-05T01:15:01",
-      "local": 9
+      "editoria_texto": "colunas/josesimao",
+      "entrada": "2026-12-05T09:12:48",
+      "local": 5
     }
   },
   "totais": {
@@ -499,6 +487,9 @@
     "https://www1.folha.uol.com.br/poder/2026/12/lula-avisa-aliados-que-deixara-indicacao-do-stf-para-2027.shtml": 1557.7,
     "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/omissao-estrategica.shtml": 924.6,
     "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pragmatismo-de-planos-de-lula-4-herda-irrealismos-e-inercias-de-lula-3.shtml": 521.0,
-    "https://www1.folha.uol.com.br/poder/2026/12/divisao-entre-bolsonarismo-e-valdemar-se-acirra-no-pl-e-governo-lula-instiga-racha.shtml": 521.0
+    "https://www1.folha.uol.com.br/poder/2026/12/divisao-entre-bolsonarismo-e-valdemar-se-acirra-no-pl-e-governo-lula-instiga-racha.shtml": 521.0,
+    "https://www1.folha.uol.com.br/mercado/2026/12/lula-da-ultimato-ao-mercosul-e-diz-que-brasil-tambem-vai-negociar-por-fora-do-bloco.shtml": 885.8,
+    "https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-diz-lula-em-discurso-lido-por-mauro-vieira.shtml": 477.8,
+    "https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml": 477.8
   }
 }
