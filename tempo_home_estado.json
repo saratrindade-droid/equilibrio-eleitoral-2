@@ -1,18 +1,5 @@
 {
-  "ativos": {
-    "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/celso-rocha-de-barros",
-      "entrada": "2026-12-05T23:59:23",
-      "local": 1
-    },
-    "https://c-level.folha.uol.com.br/negocios/2026/12/apos-veto-do-governo-lula-97-dos-apostadores-parou-de-jogar-ou-diminuiu-frequencia-diz-pesquisa.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "negocios/2026",
-      "entrada": "2026-12-06T07:13:55",
-      "local": 7
-    }
-  },
+  "ativos": {},
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
@@ -497,6 +484,8 @@
     "https://www1.folha.uol.com.br/mercado/2026/12/lula-da-ultimato-ao-mercosul-e-diz-que-brasil-tambem-vai-negociar-por-fora-do-bloco.shtml": 885.8,
     "https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-diz-lula-em-discurso-lido-por-mauro-vieira.shtml": 477.8,
     "https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml": 477.8,
-    "https://www1.folha.uol.com.br/colunas/josesimao/2026/12/adorei-o-nome-do-novo-ministro-da-fazenda-indicado-por-lula.shtml": 532.4
+    "https://www1.folha.uol.com.br/colunas/josesimao/2026/12/adorei-o-nome-do-novo-ministro-da-fazenda-indicado-por-lula.shtml": 532.4,
+    "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.shtml": 987.1,
+    "https://c-level.folha.uol.com.br/negocios/2026/12/apos-veto-do-governo-lula-97-dos-apostadores-parou-de-jogar-ou-diminuiu-frequencia-diz-pesquisa.shtml": 552.6
   }
 }
