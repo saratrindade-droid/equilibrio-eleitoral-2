@@ -1,10 +1,28 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-propos-trava-mais-dura-para-gastos-apos-cobranca-do-congresso-por-sacrificio-maior.shtml": {
+    "https://www1.folha.uol.com.br/colunas/sergio-vale/2026/12/um-legado-para-lula-4.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/sergio-vale",
+      "entrada": "2026-12-09T01:26:41",
+      "local": 1
+    },
+    "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/roger-waters-e-o-viralatismo-da-esquerda.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/marilizpereirajorge",
+      "entrada": "2026-12-09T01:26:41",
+      "local": 2
+    },
+    "https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-urgencia-e-projeto-de-lei-de-ajuste-fiscal-do-governo-lula-fica-pronto-para-votacao.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-08T15:34:18",
+      "entrada": "2026-12-09T01:26:41",
       "local": 7
+    },
+    "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pacote-fiscal-encerra-lula-3-sem-novidades-e-reforma-resta-esperar-lula-4.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/viniciustorres",
+      "entrada": "2026-12-09T01:26:41",
+      "local": 10
     }
   },
   "totais": {
@@ -495,6 +513,7 @@
     "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.shtml": 987.1,
     "https://c-level.folha.uol.com.br/negocios/2026/12/apos-veto-do-governo-lula-97-dos-apostadores-parou-de-jogar-ou-diminuiu-frequencia-diz-pesquisa.shtml": 552.6,
     "https://www1.folha.uol.com.br/mercado/2026/12/prioridade-no-fiscal-parceria-com-lula-e-pedido-de-dialogo-veja-recados-de-trabuco-apos-aceitar-fazenda.shtml": 304.7,
-    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-apresenta-pacote-para-economizar-ate-r-78-bi-em-2027-e-preve-alta-de-arrecadacao-de-r-22-bi.shtml": 681.6
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-apresenta-pacote-para-economizar-ate-r-78-bi-em-2027-e-preve-alta-de-arrecadacao-de-r-22-bi.shtml": 681.6,
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-propos-trava-mais-dura-para-gastos-apos-cobranca-do-congresso-por-sacrificio-maior.shtml": 592.4
   }
 }
