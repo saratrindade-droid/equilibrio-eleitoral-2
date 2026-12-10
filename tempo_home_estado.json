@@ -1,12 +1,5 @@
 {
-  "ativos": {
-    "https://www1.folha.uol.com.br/poder/2026/12/shows-da-posse-de-lula-terao-dinheiro-publico-e-patrocinio-viabilizado-pela-embratur.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-09T13:26:23",
-      "local": 6
-    }
-  },
+  "ativos": {},
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
@@ -500,6 +493,7 @@
     "https://www1.folha.uol.com.br/colunas/sergio-vale/2026/12/um-legado-para-lula-4.shtml": 719.7,
     "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/roger-waters-e-o-viralatismo-da-esquerda.shtml": 719.7,
     "https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-urgencia-e-projeto-de-lei-de-ajuste-fiscal-do-governo-lula-fica-pronto-para-votacao.shtml": 719.7,
-    "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pacote-fiscal-encerra-lula-3-sem-novidades-e-reforma-resta-esperar-lula-4.shtml": 719.7
+    "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pacote-fiscal-encerra-lula-3-sem-novidades-e-reforma-resta-esperar-lula-4.shtml": 719.7,
+    "https://www1.folha.uol.com.br/poder/2026/12/shows-da-posse-de-lula-terao-dinheiro-publico-e-patrocinio-viabilizado-pela-embratur.shtml": 900.5
   }
 }
