@@ -1,16 +1,22 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml": {
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "poder/2026",
-      "entrada": "2026-12-12T03:20:23",
+      "entrada": "2026-12-12T18:38:14",
       "local": 6
     },
-    "https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml": {
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-fara-divulgacoes-diarias-do-governo-pelo-celular-e-critica-imprensa-nao-quero-ser-interpretado.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-12T03:20:23",
-      "local": 7
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-12T18:38:14",
+      "local": 8
+    },
+    "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janja-estima-500-mil-pessoas-na-posse-de-lula-e-anuncia-shows-de-zeca-pagodinho-e-tom-morello.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "blogs/brasilia-hoje",
+      "entrada": "2026-12-12T18:38:14",
+      "local": 9
     }
   },
   "totais": {
@@ -508,6 +514,8 @@
     "https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-urgencia-e-projeto-de-lei-de-ajuste-fiscal-do-governo-lula-fica-pronto-para-votacao.shtml": 719.7,
     "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/pacote-fiscal-encerra-lula-3-sem-novidades-e-reforma-resta-esperar-lula-4.shtml": 719.7,
     "https://www1.folha.uol.com.br/poder/2026/12/shows-da-posse-de-lula-terao-dinheiro-publico-e-patrocinio-viabilizado-pela-embratur.shtml": 900.5,
-    "https://www1.folha.uol.com.br/colunas/juliano-spyer/2026/12/lula-pode-surpreender-criticos-evangelicos-vetando-o-pl-da-biblia.shtml": 846.0
+    "https://www1.folha.uol.com.br/colunas/juliano-spyer/2026/12/lula-pode-surpreender-criticos-evangelicos-vetando-o-pl-da-biblia.shtml": 846.0,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml": 917.9,
+    "https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml": 917.9
   }
 }
