@@ -1,18 +1,5 @@
 {
-  "ativos": {
-    "https://www1.folha.uol.com.br/colunas/marceloleite/2026/12/lula-toma-ideias-da-direita-para-tratar-de-terras-indigenas.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/marceloleite",
-      "entrada": "2026-12-13T23:13:05",
-      "local": 3
-    },
-    "https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-13T23:13:05",
-      "local": 7
-    }
-  },
+  "ativos": {},
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
@@ -513,6 +500,8 @@
     "https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml": 917.9,
     "https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml": 786.6,
     "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-fara-divulgacoes-diarias-do-governo-pelo-celular-e-critica-imprensa-nao-quero-ser-interpretado.shtml": 786.6,
-    "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janja-estima-500-mil-pessoas-na-posse-de-lula-e-anuncia-shows-de-zeca-pagodinho-e-tom-morello.shtml": 786.6
+    "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janja-estima-500-mil-pessoas-na-posse-de-lula-e-anuncia-shows-de-zeca-pagodinho-e-tom-morello.shtml": 786.6,
+    "https://www1.folha.uol.com.br/colunas/marceloleite/2026/12/lula-toma-ideias-da-direita-para-tratar-de-terras-indigenas.shtml": 695.7,
+    "https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml": 695.7
   }
 }
