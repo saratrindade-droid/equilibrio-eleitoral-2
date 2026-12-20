@@ -4,7 +4,19 @@
       "categoria_texto": "Lula",
       "editoria_texto": "colunas/eliogaspari",
       "entrada": "2026-12-20T10:41:57",
-      "local": 1
+      "local": 2
+    },
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-20T15:52:05",
+      "local": 6
+    },
+    "https://www1.folha.uol.com.br/ilustrissima/2026/12/por-que-prognosticos-nao-captaram-virada-de-lula-nas-urnas.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "ilustrissima/2026",
+      "entrada": "2026-12-20T15:52:05",
+      "local": 8
     }
   },
   "totais": {
