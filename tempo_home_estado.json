@@ -1,5 +1,12 @@
 {
-  "ativos": {},
+  "ativos": {
+    "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/eliogaspari",
+      "entrada": "2026-12-20T10:41:57",
+      "local": 1
+    }
+  },
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
