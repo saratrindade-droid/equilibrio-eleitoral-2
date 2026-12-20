@@ -1,11 +1,5 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/eliogaspari",
-      "entrada": "2026-12-20T10:41:57",
-      "local": 2
-    },
     "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "poder/2026",
@@ -533,6 +527,7 @@
     "https://www1.folha.uol.com.br/colunas/demetriomagnoli/2026/12/milicias-virtuais.shtml": 903.7,
     "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml": 363.5,
     "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-e-xi-celebram-parceria-em-miami-mas-se-dividem-na-declaracao-do-g20.shtml": 252.6,
-    "https://www1.folha.uol.com.br/ilustrissima/2026/12/por-que-prognosticos-nao-captaram-virada-de-lula-nas-urnas.shtml": 231.1
+    "https://www1.folha.uol.com.br/ilustrissima/2026/12/por-que-prognosticos-nao-captaram-virada-de-lula-nas-urnas.shtml": 231.1,
+    "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml": 731.2
   }
 }
