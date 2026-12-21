@@ -1,16 +1,10 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml": {
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-20T15:52:05",
+      "editoria_texto": "mercado/2026",
+      "entrada": "2026-12-21T01:47:21",
       "local": 6
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-20T19:43:11",
-      "local": 8
     }
   },
   "totais": {
@@ -528,6 +522,8 @@
     "https://www1.folha.uol.com.br/mercado/2026/12/camara-retoma-votacao-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo.shtml": 363.5,
     "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-e-xi-celebram-parceria-em-miami-mas-se-dividem-na-declaracao-do-g20.shtml": 252.6,
     "https://www1.folha.uol.com.br/ilustrissima/2026/12/por-que-prognosticos-nao-captaram-virada-de-lula-nas-urnas.shtml": 231.1,
-    "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml": 731.2
+    "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml": 731.2,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml": 595.3,
+    "https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml": 364.2
   }
 }
