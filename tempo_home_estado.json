@@ -1,28 +1,16 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-22T19:08:40",
-      "local": 6
-    },
-    "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/no-quarto-mandato-lula-assume-personagem-sem-freios.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/dora-kramer",
-      "entrada": "2026-12-22T23:48:56",
-      "local": 1
-    },
-    "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/lula-dara-as-costas-para-o-sucesso.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/helioschwartsman",
-      "entrada": "2026-12-22T23:48:56",
-      "local": 2
-    },
     "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/lula-deveria-implorar-por-marina.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "colunas/marilizpereirajorge",
       "entrada": "2026-12-23T03:41:50",
-      "local": 3
+      "local": 4
+    },
+    "https://c-level.folha.uol.com.br/financas/2026/12/sob-lula-3-bolsa-brasileira-tem-menor-numero-de-aberturas-de-capital-desde-o-inicio-do-plano-real.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "financas/2026",
+      "entrada": "2026-12-23T10:58:07",
+      "local": 6
     }
   },
   "totais": {
@@ -546,6 +534,9 @@
     "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml": 369.8,
     "https://www1.folha.uol.com.br/colunas/joel-pinheiro-da-fonseca/2026/12/quem-e-milicia-digital.shtml": 880.4,
     "https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml": 429.3,
-    "https://www1.folha.uol.com.br/poder/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro-apos-lula-tirar-articulacao-politica-do-pt.shtml": 280.3
+    "https://www1.folha.uol.com.br/poder/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro-apos-lula-tirar-articulacao-politica-do-pt.shtml": 280.3,
+    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml": 949.5,
+    "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/no-quarto-mandato-lula-assume-personagem-sem-freios.shtml": 669.2,
+    "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/lula-dara-as-costas-para-o-sucesso.shtml": 669.2
   }
 }
