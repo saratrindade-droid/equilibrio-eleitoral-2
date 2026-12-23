@@ -4,13 +4,25 @@
       "categoria_texto": "Lula",
       "editoria_texto": "colunas/marilizpereirajorge",
       "entrada": "2026-12-23T03:41:50",
-      "local": 4
+      "local": 2
     },
-    "https://c-level.folha.uol.com.br/financas/2026/12/sob-lula-3-bolsa-brasileira-tem-menor-numero-de-aberturas-de-capital-desde-o-inicio-do-plano-real.shtml": {
+    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "financas/2026",
-      "entrada": "2026-12-23T10:58:07",
+      "editoria_texto": "mercado/2026",
+      "entrada": "2026-12-23T17:48:56",
       "local": 6
+    },
+    "https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "mercado/2026",
+      "entrada": "2026-12-23T17:48:56",
+      "local": 7
+    },
+    "https://www1.folha.uol.com.br/poder/2026/10/datafolha-brasil-esta-pior-apos-lula-3-para-39-e-melhor-para-36.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-23T17:48:56",
+      "local": 8
     }
   },
   "totais": {
@@ -537,6 +549,7 @@
     "https://www1.folha.uol.com.br/poder/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro-apos-lula-tirar-articulacao-politica-do-pt.shtml": 280.3,
     "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml": 949.5,
     "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/no-quarto-mandato-lula-assume-personagem-sem-freios.shtml": 669.2,
-    "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/lula-dara-as-costas-para-o-sucesso.shtml": 669.2
+    "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/lula-dara-as-costas-para-o-sucesso.shtml": 669.2,
+    "https://c-level.folha.uol.com.br/financas/2026/12/sob-lula-3-bolsa-brasileira-tem-menor-numero-de-aberturas-de-capital-desde-o-inicio-do-plano-real.shtml": 410.8
   }
 }
