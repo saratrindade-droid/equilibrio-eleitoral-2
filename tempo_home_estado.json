@@ -1,22 +1,10 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-23T17:48:56",
-      "local": 9
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml": {
+    "https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "poder/2026",
-      "entrada": "2026-12-23T22:18:17",
+      "entrada": "2026-12-24T09:30:41",
       "local": 6
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/camilo-santana-conquistou-lula-com-vitorias-eleitorais-e-desagradou-pt-com-pragmatismo.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-23T22:18:17",
-      "local": 8
     }
   },
   "totais": {
@@ -547,6 +535,9 @@
     "https://c-level.folha.uol.com.br/financas/2026/12/sob-lula-3-bolsa-brasileira-tem-menor-numero-de-aberturas-de-capital-desde-o-inicio-do-plano-real.shtml": 410.8,
     "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/lula-deveria-implorar-por-marina.shtml": 1116.5,
     "https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml": 269.4,
-    "https://www1.folha.uol.com.br/poder/2026/10/datafolha-brasil-esta-pior-apos-lula-3-para-39-e-melhor-para-36.shtml": 269.4
+    "https://www1.folha.uol.com.br/poder/2026/10/datafolha-brasil-esta-pior-apos-lula-3-para-39-e-melhor-para-36.shtml": 269.4,
+    "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml": 941.8,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml": 672.4,
+    "https://www1.folha.uol.com.br/poder/2026/12/camilo-santana-conquistou-lula-com-vitorias-eleitorais-e-desagradou-pt-com-pragmatismo.shtml": 672.4
   }
 }
