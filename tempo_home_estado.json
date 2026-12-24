@@ -4,7 +4,19 @@
       "categoria_texto": "Lula",
       "editoria_texto": "poder/2026",
       "entrada": "2026-12-24T09:30:41",
+      "local": 9
+    },
+    "https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-24T16:48:46",
       "local": 6
+    },
+    "https://www1.folha.uol.com.br/poder/2026/12/quem-e-jack-rocha-anunciada-por-lula-como-futura-ministra-da-igualdade-racial.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-24T16:48:46",
+      "local": 8
     }
   },
   "totais": {
