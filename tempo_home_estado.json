@@ -1,22 +1,10 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-inoportuna-presenca-de-waters.shtml": {
+    "https://www1.folha.uol.com.br/colunas/alvaro-costa-e-silva/2026/12/lula-enfrenta-jabutis-e-congresso-avanca-sobre-o-orcamento.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "colunas/dora-kramer",
-      "entrada": "2026-12-25T01:52:51",
+      "editoria_texto": "colunas/alvaro-costa-e-silva",
+      "entrada": "2026-12-25T21:10:20",
       "local": 1
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-25T15:55:57",
-      "local": 7
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/datafolha-lula-3-tem-a-pior-avaliacao-de-fim-de-seus-mandatos.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-25T15:55:57",
-      "local": 10
     }
   },
   "totais": {
@@ -554,6 +542,9 @@
     "https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml": 730.3,
     "https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml": 292.2,
     "https://www1.folha.uol.com.br/poder/2026/12/quem-e-jack-rocha-anunciada-por-lula-como-futura-ministra-da-igualdade-racial.shtml": 292.2,
-    "https://www1.folha.uol.com.br/opiniao/2026/12/lula-um-bom-velhinho-para-o-centrao.shtml": 647.7
+    "https://www1.folha.uol.com.br/opiniao/2026/12/lula-um-bom-velhinho-para-o-centrao.shtml": 647.7,
+    "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-inoportuna-presenca-de-waters.shtml": 1157.5,
+    "https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml": 314.4,
+    "https://www1.folha.uol.com.br/poder/2026/12/datafolha-lula-3-tem-a-pior-avaliacao-de-fim-de-seus-mandatos.shtml": 314.4
   }
 }
