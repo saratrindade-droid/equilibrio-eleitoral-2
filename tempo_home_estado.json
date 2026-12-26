@@ -1,12 +1,5 @@
 {
-  "ativos": {
-    "https://www1.folha.uol.com.br/colunas/alvaro-costa-e-silva/2026/12/lula-enfrenta-jabutis-e-congresso-avanca-sobre-o-orcamento.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/alvaro-costa-e-silva",
-      "entrada": "2026-12-25T21:10:20",
-      "local": 1
-    }
-  },
+  "ativos": {},
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
@@ -545,6 +538,7 @@
     "https://www1.folha.uol.com.br/opiniao/2026/12/lula-um-bom-velhinho-para-o-centrao.shtml": 647.7,
     "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-inoportuna-presenca-de-waters.shtml": 1157.5,
     "https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml": 314.4,
-    "https://www1.folha.uol.com.br/poder/2026/12/datafolha-lula-3-tem-a-pior-avaliacao-de-fim-de-seus-mandatos.shtml": 314.4
+    "https://www1.folha.uol.com.br/poder/2026/12/datafolha-lula-3-tem-a-pior-avaliacao-de-fim-de-seus-mandatos.shtml": 314.4,
+    "https://www1.folha.uol.com.br/colunas/alvaro-costa-e-silva/2026/12/lula-enfrenta-jabutis-e-congresso-avanca-sobre-o-orcamento.shtml": 241.1
   }
 }
