@@ -1,5 +1,18 @@
 {
-  "ativos": {},
+  "ativos": {
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-26T18:57:35",
+      "local": 6
+    },
+    "https://www1.folha.uol.com.br/poder/2026/12/kassab-vira-ministro-de-lula-apos-aliancas-com-maluf-serra-dilma-temer-e-tarcisio.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-26T18:57:35",
+      "local": 7
+    }
+  },
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
