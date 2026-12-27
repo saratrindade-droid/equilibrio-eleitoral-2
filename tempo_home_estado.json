@@ -1,22 +1,16 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/opiniao/2026/12/lula-na-fazenda-deu-em-estagflacao.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "opiniao/2026",
-      "entrada": "2026-12-27T01:56:00",
-      "local": 6
-    },
-    "https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml": {
+    "https://www1.folha.uol.com.br/mercado/2026/12/comercio-exterior-muda-entre-mandatos-de-lula-amplia-vendas-a-china-e-enfrenta-tarifas-dos-eua.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-27T01:56:00",
-      "local": 7
+      "entrada": "2026-12-27T08:27:35",
+      "local": 6
     },
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-jornalista-que-criticou-canal-de-janones-deve-ser-miliciano-da-comunicacao.shtml": {
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-abre-consulta-a-setores-sobre-medidas-de-protecao-a-industria-brasileira.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-27T01:56:00",
-      "local": 9
+      "editoria_texto": "mercado/2026",
+      "entrada": "2026-12-27T08:27:35",
+      "local": 8
     }
   },
   "totais": {
@@ -539,7 +533,7 @@
     "https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml": 364.2,
     "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml": 369.8,
     "https://www1.folha.uol.com.br/colunas/joel-pinheiro-da-fonseca/2026/12/quem-e-milicia-digital.shtml": 880.4,
-    "https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml": 876.6,
+    "https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml": 1268.2,
     "https://www1.folha.uol.com.br/poder/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro-apos-lula-tirar-articulacao-politica-do-pt.shtml": 280.3,
     "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml": 949.5,
     "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/no-quarto-mandato-lula-assume-personagem-sem-freios.shtml": 669.2,
@@ -560,6 +554,8 @@
     "https://www1.folha.uol.com.br/poder/2026/12/datafolha-lula-3-tem-a-pior-avaliacao-de-fim-de-seus-mandatos.shtml": 314.4,
     "https://www1.folha.uol.com.br/colunas/alvaro-costa-e-silva/2026/12/lula-enfrenta-jabutis-e-congresso-avanca-sobre-o-orcamento.shtml": 241.1,
     "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml": 418.4,
-    "https://www1.folha.uol.com.br/poder/2026/12/kassab-vira-ministro-de-lula-apos-aliancas-com-maluf-serra-dilma-temer-e-tarcisio.shtml": 418.4
+    "https://www1.folha.uol.com.br/poder/2026/12/kassab-vira-ministro-de-lula-apos-aliancas-com-maluf-serra-dilma-temer-e-tarcisio.shtml": 418.4,
+    "https://www1.folha.uol.com.br/opiniao/2026/12/lula-na-fazenda-deu-em-estagflacao.shtml": 391.6,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-jornalista-que-criticou-canal-de-janones-deve-ser-miliciano-da-comunicacao.shtml": 391.6
   }
 }
