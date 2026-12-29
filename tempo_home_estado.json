@@ -1,5 +1,24 @@
 {
-  "ativos": {},
+  "ativos": {
+    "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-dificil-tarefa-de-controlar-a-infidelidade-parlamentar.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/dora-kramer",
+      "entrada": "2026-12-29T20:30:28",
+      "local": 2
+    },
+    "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/tirem-o-microfone-de-lula.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/marilizpereirajorge",
+      "entrada": "2026-12-29T20:30:28",
+      "local": 4
+    },
+    "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "mercado/2026",
+      "entrada": "2026-12-29T20:30:28",
+      "local": 6
+    }
+  },
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
