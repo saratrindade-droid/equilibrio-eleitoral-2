@@ -1,12 +1,5 @@
 {
-  "ativos": {
-    "https://www1.folha.uol.com.br/mundo/2026/12/ataque-de-trump-a-cuba-desafia-lula-4.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "mundo/2026",
-      "entrada": "2026-12-28T22:18:15",
-      "local": 12
-    }
-  },
+  "ativos": {},
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
@@ -553,6 +546,7 @@
     "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-jornalista-que-criticou-canal-de-janones-deve-ser-miliciano-da-comunicacao.shtml": 391.6,
     "https://www1.folha.uol.com.br/mercado/2026/12/comercio-exterior-muda-entre-mandatos-de-lula-amplia-vendas-a-china-e-enfrenta-tarifas-dos-eua.shtml": 691.7,
     "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-abre-consulta-a-setores-sobre-medidas-de-protecao-a-industria-brasileira.shtml": 691.7,
-    "https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-condena-ataque-dos-eua-contra-cuba-e-fala-em-flagrante-violacao-do-direito-internacional.shtml": 617.2
+    "https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-condena-ataque-dos-eua-contra-cuba-e-fala-em-flagrante-violacao-do-direito-internacional.shtml": 617.2,
+    "https://www1.folha.uol.com.br/mundo/2026/12/ataque-de-trump-a-cuba-desafia-lula-4.shtml": 358.4
   }
 }
