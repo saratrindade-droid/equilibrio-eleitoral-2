@@ -1,22 +1,16 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-dificil-tarefa-de-controlar-a-infidelidade-parlamentar.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/dora-kramer",
-      "entrada": "2026-12-29T20:30:28",
-      "local": 2
-    },
     "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/tirem-o-microfone-de-lula.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "colunas/marilizpereirajorge",
       "entrada": "2026-12-29T20:30:28",
-      "local": 4
+      "local": 5
     },
-    "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml": {
+    "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-29T20:30:28",
-      "local": 6
+      "editoria_texto": "mundo/2026",
+      "entrada": "2026-12-30T01:31:15",
+      "local": 8
     }
   },
   "totais": {
@@ -566,6 +560,8 @@
     "https://www1.folha.uol.com.br/mercado/2026/12/comercio-exterior-muda-entre-mandatos-de-lula-amplia-vendas-a-china-e-enfrenta-tarifas-dos-eua.shtml": 691.7,
     "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-abre-consulta-a-setores-sobre-medidas-de-protecao-a-industria-brasileira.shtml": 691.7,
     "https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-condena-ataque-dos-eua-contra-cuba-e-fala-em-flagrante-violacao-do-direito-internacional.shtml": 617.2,
-    "https://www1.folha.uol.com.br/mundo/2026/12/ataque-de-trump-a-cuba-desafia-lula-4.shtml": 358.4
+    "https://www1.folha.uol.com.br/mundo/2026/12/ataque-de-trump-a-cuba-desafia-lula-4.shtml": 358.4,
+    "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-dificil-tarefa-de-controlar-a-infidelidade-parlamentar.shtml": 300.8,
+    "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml": 300.8
   }
 }
