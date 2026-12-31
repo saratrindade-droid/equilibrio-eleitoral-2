@@ -1,22 +1,34 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/colunas/painel/2026/12/pessoa-e-anti-lula-e-politicas-defendidas-por-ele-nao-vao-prosperar-em-novo-governo-diz-lindbergh.shtml": {
+    "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml": {
       "categoria_texto": "Lula",
-      "editoria_texto": "colunas/painel",
-      "entrada": "2026-12-31T02:52:51",
-      "local": 10
-    },
-    "https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/marcosaugustogoncalves",
-      "entrada": "2026-12-31T10:03:01",
+      "editoria_texto": "colunas/viniciustorres",
+      "entrada": "2026-12-31T17:50:58",
       "local": 1
     },
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml": {
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "poder/2026",
-      "entrada": "2026-12-31T10:03:01",
+      "entrada": "2026-12-31T17:50:58",
       "local": 6
+    },
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-prioriza-indicados-do-sudeste-e-tera-ministro-mais-novo-e-ministra-mais-velha-dos-4-governos.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-31T17:50:58",
+      "local": 7
+    },
+    "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-31T17:50:58",
+      "local": 8
+    },
+    "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-31T17:50:58",
+      "local": 10
     }
   },
   "totais": {
@@ -573,6 +585,9 @@
     "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml": 420.8,
     "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml": 430.2,
     "https://www1.folha.uol.com.br/poder/2026/12/lula-4-bate-recorde-de-participacao-do-centrao-com-25-dos-ministerios-para-partidos-que-nao-o-apoiaram.shtml": 430.2,
-    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-confirma-permanencia-de-bruno-moretti-no-ministerio-do-planejamento.shtml": 430.2
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-confirma-permanencia-de-bruno-moretti-no-ministerio-do-planejamento.shtml": 430.2,
+    "https://www1.folha.uol.com.br/colunas/painel/2026/12/pessoa-e-anti-lula-e-politicas-defendidas-por-ele-nao-vao-prosperar-em-novo-governo-diz-lindbergh.shtml": 898.1,
+    "https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml": 468.0,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml": 468.0
   }
 }
