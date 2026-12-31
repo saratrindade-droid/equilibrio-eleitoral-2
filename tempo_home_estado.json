@@ -1,28 +1,22 @@
 {
   "ativos": {
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml": {
-      "categoria_texto": "Lula e Haddad",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-31T02:52:51",
-      "local": 6
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-4-bate-recorde-de-participacao-do-centrao-com-25-dos-ministerios-para-partidos-que-nao-o-apoiaram.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-31T02:52:51",
-      "local": 7
-    },
-    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-confirma-permanencia-de-bruno-moretti-no-ministerio-do-planejamento.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2026",
-      "entrada": "2026-12-31T02:52:51",
-      "local": 8
-    },
     "https://www1.folha.uol.com.br/colunas/painel/2026/12/pessoa-e-anti-lula-e-politicas-defendidas-por-ele-nao-vao-prosperar-em-novo-governo-diz-lindbergh.shtml": {
       "categoria_texto": "Lula",
       "editoria_texto": "colunas/painel",
       "entrada": "2026-12-31T02:52:51",
       "local": 10
+    },
+    "https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/marcosaugustogoncalves",
+      "entrada": "2026-12-31T10:03:01",
+      "local": 1
+    },
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "poder/2026",
+      "entrada": "2026-12-31T10:03:01",
+      "local": 6
     }
   },
   "totais": {
@@ -576,6 +570,9 @@
     "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-dificil-tarefa-de-controlar-a-infidelidade-parlamentar.shtml": 300.8,
     "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml": 300.8,
     "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/tirem-o-microfone-de-lula.shtml": 721.6,
-    "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml": 420.8
+    "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml": 420.8,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml": 430.2,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-4-bate-recorde-de-participacao-do-centrao-com-25-dos-ministerios-para-partidos-que-nao-o-apoiaram.shtml": 430.2,
+    "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-confirma-permanencia-de-bruno-moretti-no-ministerio-do-planejamento.shtml": 430.2
   }
 }
