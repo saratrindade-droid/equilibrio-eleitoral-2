@@ -1,5 +1,18 @@
 {
-  "ativos": {},
+  "ativos": {
+    "https://www1.folha.uol.com.br/colunas/helioschwartsman/2027/01/brasileiro-e-acuado-pelos-lobbies.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "colunas/helioschwartsman",
+      "entrada": "2027-01-01T19:14:14",
+      "local": 1
+    },
+    "https://www1.folha.uol.com.br/mercado/2027/01/lula-veta-protecao-a-corte-de-gastos-no-legislativo-e-judiciario.shtml": {
+      "categoria_texto": "Lula",
+      "editoria_texto": "mercado/2027",
+      "entrada": "2027-01-01T19:14:14",
+      "local": 6
+    }
+  },
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
