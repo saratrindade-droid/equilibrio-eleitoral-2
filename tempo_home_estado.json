@@ -1,36 +1,5 @@
 {
-  "ativos": {
-    "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/viniciustorres",
-      "entrada": "2026-12-31T17:50:58",
-      "local": 3
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-31T17:50:58",
-      "local": 6
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-prioriza-indicados-do-sudeste-e-tera-ministro-mais-novo-e-ministra-mais-velha-dos-4-governos.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-31T17:50:58",
-      "local": 7
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-31T17:50:58",
-      "local": 8
-    },
-    "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "poder/2026",
-      "entrada": "2026-12-31T17:50:58",
-      "local": 10
-    }
-  },
+  "ativos": {},
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
@@ -588,6 +557,11 @@
     "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-confirma-permanencia-de-bruno-moretti-no-ministerio-do-planejamento.shtml": 430.2,
     "https://www1.folha.uol.com.br/colunas/painel/2026/12/pessoa-e-anti-lula-e-politicas-defendidas-por-ele-nao-vao-prosperar-em-novo-governo-diz-lindbergh.shtml": 898.1,
     "https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml": 468.0,
-    "https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml": 468.0
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml": 468.0,
+    "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml": 1080.1,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml": 1080.1,
+    "https://www1.folha.uol.com.br/poder/2026/12/lula-prioriza-indicados-do-sudeste-e-tera-ministro-mais-novo-e-ministra-mais-velha-dos-4-governos.shtml": 1080.1,
+    "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml": 1080.1,
+    "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml": 1080.1
   }
 }
