@@ -1,12 +1,5 @@
 {
-  "ativos": {
-    "https://www1.folha.uol.com.br/colunas/helioschwartsman/2027/01/brasileiro-e-acuado-pelos-lobbies.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "colunas/helioschwartsman",
-      "entrada": "2027-01-01T19:14:14",
-      "local": 4
-    }
-  },
+  "ativos": {},
   "totais": {
     "https://www1.folha.uol.com.br/poder/2026/08/mendonca-determina-entrega-de-dados-sobre-encontro-do-pt-e-de-projeto-porta-vozes-de-lula.shtml": 152.6,
     "https://www1.folha.uol.com.br/poder/2026/08/lula-declara-ao-tse-que-patrimonio-caiu-r-26-milhoes-em-relacao-a-2022.shtml": 152.6,
@@ -570,6 +563,7 @@
     "https://www1.folha.uol.com.br/poder/2026/12/lula-prioriza-indicados-do-sudeste-e-tera-ministro-mais-novo-e-ministra-mais-velha-dos-4-governos.shtml": 1080.1,
     "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml": 1080.1,
     "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml": 1080.1,
-    "https://www1.folha.uol.com.br/mercado/2027/01/lula-veta-protecao-a-corte-de-gastos-no-legislativo-e-judiciario.shtml": 333.2
+    "https://www1.folha.uol.com.br/mercado/2027/01/lula-veta-protecao-a-corte-de-gastos-no-legislativo-e-judiciario.shtml": 333.2,
+    "https://www1.folha.uol.com.br/colunas/helioschwartsman/2027/01/brasileiro-e-acuado-pelos-lobbies.shtml": 721.6
   }
 }
