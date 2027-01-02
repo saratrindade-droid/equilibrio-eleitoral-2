@@ -4,13 +4,7 @@
       "categoria_texto": "Lula",
       "editoria_texto": "colunas/helioschwartsman",
       "entrada": "2027-01-01T19:14:14",
-      "local": 1
-    },
-    "https://www1.folha.uol.com.br/mercado/2027/01/lula-veta-protecao-a-corte-de-gastos-no-legislativo-e-judiciario.shtml": {
-      "categoria_texto": "Lula",
-      "editoria_texto": "mercado/2027",
-      "entrada": "2027-01-01T19:14:14",
-      "local": 6
+      "local": 4
     }
   },
   "totais": {
@@ -575,6 +569,7 @@
     "https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml": 1080.1,
     "https://www1.folha.uol.com.br/poder/2026/12/lula-prioriza-indicados-do-sudeste-e-tera-ministro-mais-novo-e-ministra-mais-velha-dos-4-governos.shtml": 1080.1,
     "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml": 1080.1,
-    "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml": 1080.1
+    "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml": 1080.1,
+    "https://www1.folha.uol.com.br/mercado/2027/01/lula-veta-protecao-a-corte-de-gastos-no-legislativo-e-judiciario.shtml": 333.2
   }
 }
